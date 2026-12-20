@@ -1,0 +1,3 @@
+html,body{margin:0;height:100%;background:#05030a;overflow:hidden}
+#stage{height:100%;aspect-ratio:9/16;max-width:100%;margin:0 auto;background:#000}
+#view{width:100%;height:100%;display:block}
